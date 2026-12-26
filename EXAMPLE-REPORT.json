@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "tool_version": "0.1.0",
+  "manifest_count": 3,
+  "entries": [
+    {
+      "path": "copy-a/SKILL.md",
+      "name": "beispiel",
+      "sha256": "c7abd153e3257e098f68a02e20423e4a2bdfe3192524d08208a95895c5dbb7e8",
+      "flags": []
+    },
+    {
+      "path": "copy-b/SKILL.md",
+      "name": "beispiel",
+      "sha256": "c7abd153e3257e098f68a02e20423e4a2bdfe3192524d08208a95895c5dbb7e8",
+      "flags": []
+    },
+    {
+      "path": "review/SKILL.md",
+      "name": "review",
+      "sha256": "50cd4c1619316d0402ee106a1350a64f6fb053a524c8b82eb7e3cc2e1858f180",
+      "flags": [
+        "permission_override"
+      ]
+    }
+  ],
+  "identical_manifests": [
+    [
+      "copy-a/SKILL.md",
+      "copy-b/SKILL.md"
+    ]
+  ],
+  "repeated_names": {
+    "beispiel": [
+      "copy-a/SKILL.md",
+      "copy-b/SKILL.md"
+    ]
+  },
+  "errors": [],
+  "skipped_symlinks": 0,
+  "note": "Heuristic review; no security certification. Matching manifests do not prove identical skill folders."
+}

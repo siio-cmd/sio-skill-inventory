@@ -1,0 +1,2 @@
+# Contributing
+Open a bug report with a synthetic minimal example, expected and actual results, OS and Python version. Never attach credentials or confidential skill contents. Run `python -m unittest discover -s tests -v` before proposing a change. Maintainers review changes for correctness, privacy, compatibility and license obligations; passing tests alone are not approval. Keep the tool offline, dependency-light and read-only by default.
